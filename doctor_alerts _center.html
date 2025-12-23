@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alerts Center - CareConnect</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#3B82F6",
+            "background-light": "#f6f7f8",
+            "background-dark": "#111921",
+            "critical": "#EF4444",
+            "medication": "#F97316",
+            "system": "#3B82F6"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+.material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+		}
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex h-full grow flex-row">
+<aside class="flex flex-col gap-y-6 p-4 bg-white dark:bg-gray-900/50 w-64 border-r border-gray-200 dark:border-gray-800 shrink-0">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">local_hospital</span>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white"><a href="index.html">CareConnect</a></h1> </div>
+<div class="flex flex-col gap-4">
+<div class="flex gap-3 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Portrait of Dr. Evelyn Reed" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsEGKBJyPxkVsbXS95M2C5FxaVg1OQQjRWEBRTshVz5V09oGUkMGwueqXWRrd5rmR_NpEI8MeD766s-RubkJQcxGehSkXsr5Mvsr88ZCh4IPMTS227xO33cOMf5XWipiefPLDqqfOMvIZ1LQUhHBSr8FNKvgBgc5FCq9ed1xk7SGCo7xKl4pHsWM-0vrlY_33YyKfb32DHdCwv7AvD58tKfyrehIgkOERHPOA-IzbdhoKQKd8DgBJ58z7WjCu30ttgwP8mSxgH5lk");'></div>
+<div class="flex flex-col">
+<h2 class="text-gray-900 dark:text-white text-base font-medium leading-normal">Dr. Evelyn Reed</h2>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Oncologist</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="doctor_dashboard.html">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400">dashboard</span>
+<p class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="doctor-patients.html"> <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">groups</span>
+<p class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal">Patients</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20" href="doctor_alerts_center.html"> <span class="material-symbols-outlined text-primary">notifications_active</span>
+<p class="text-primary text-sm font-bold leading-normal">Alerts Center</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="doctor-messages.html"> <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">mail</span>
+<p class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal">Messages</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="doctor-settings.html"> <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">settings</span>
+<p class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal">Settings</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="help.html"> <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">help</span>
+<p class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal">Help</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="index.html"> <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">logout</span>
+<p class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal">Logout</p>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-6 md:p-8">
+<div class="flex flex-col gap-6 max-w-5xl mx-auto">
+<header class="flex flex-wrap justify-between items-center gap-4">
+<h1 class="text-gray-900 dark:text-white text-4xl font-black tracking-tighter">Alerts Center</h1>
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-sm font-bold hover:bg-gray-300 dark:hover:bg-gray-600">
+<span>Mark All as Read</span>
+</button>
+</header>
+<div class="flex flex-col gap-4 p-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm">
+<div class="flex flex-wrap items-center gap-4">
+<div class="flex-1 min-w-[250px]">
+<label class="flex flex-col h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-gray-500 dark:text-gray-400 flex bg-gray-100 dark:bg-gray-800 items-center justify-center pl-4 rounded-l-lg">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary border-none bg-gray-100 dark:bg-gray-800 h-full placeholder:text-gray-500 dark:placeholder-gray-400 px-4 text-base font-normal" placeholder="Search alerts..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-2 flex-wrap">
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-primary/10 dark:bg-primary/20 px-4 text-primary text-sm font-medium">All</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-gray-800 px-4 text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 text-sm font-medium">Critical Vitals</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-gray-800 px-4 text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 text-sm font-medium">Medication</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-gray-800 px-4 text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 text-sm font-medium">System</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-gray-800 pl-4 pr-3 text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 text-sm font-medium">
+<span>Status: All</span>
+<span class="material-symbols-outlined">arrow_drop_down</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col divide-y divide-gray-200 dark:divide-gray-800">
+<div class="flex gap-4 bg-blue-50 dark:bg-blue-900/20 px-4 py-3 items-center hover:bg-blue-100 dark:hover:bg-blue-900/30 transition-colors duration-200">
+<div class="w-1 h-12 bg-primary rounded-full"></div>
+<div class="flex items-center gap-4 flex-1">
+<div class="text-critical flex items-center justify-center rounded-lg bg-critical/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">monitor_heart</span>
+</div>
+<div class="flex-1">
+<p class="text-gray-900 dark:text-white text-base font-bold">High Heart Rate Detected</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm"><span class="font-bold text-gray-800 dark:text-gray-200">John Doe</span> - 2 minutes ago</p>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<a class="text-sm font-medium text-primary hover:underline" href="doctor-patient-view.html">View Patient</a> <button class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200">Archive</button>
+</div>
+</div>
+<div class="flex gap-4 bg-blue-50 dark:bg-blue-900/20 px-4 py-3 items-center hover:bg-blue-100 dark:hover:bg-blue-900/30 transition-colors duration-200">
+<div class="w-1 h-12 bg-primary rounded-full"></div>
+<div class="flex items-center gap-4 flex-1">
+<div class="text-medication flex items-center justify-center rounded-lg bg-medication/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">pill</span>
+</div>
+<div class="flex-1">
+<p class="text-gray-900 dark:text-white text-base font-bold">Missed Medication Reminder</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm"><span class="font-bold text-gray-800 dark:text-gray-200">Jane Smith</span> - 1 hour ago</p>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<a class="text-sm font-medium text-primary hover:underline" href="doctor-patient-view.html">View Patient</a> <button class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200">Archive</button>
+</div>
+</div>
+<div class="flex gap-4 bg-white dark:bg-transparent px-4 py-3 items-center hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors duration-200">
+<div class="w-1 h-12 bg-transparent rounded-full"></div>
+<div class="flex items-center gap-4 flex-1">
+<div class="text-system flex items-center justify-center rounded-lg bg-system/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">info</span>
+</div>
+<div class="flex-1">
+<p class="text-gray-800 dark:text-gray-200 text-base font-medium">System Update Available</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Yesterday at 3:45 PM</p>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<button class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200">Archive</button>
+</div>
+</div>
+<div class="flex gap-4 bg-white dark:bg-transparent px-4 py-3 items-center hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors duration-200">
+<div class="w-1 h-12 bg-transparent rounded-full"></div>
+<div class="flex items-center gap-4 flex-1">
+<div class="text-critical flex items-center justify-center rounded-lg bg-critical/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">blood_pressure</span>
+</div>
+<div class="flex-1">
+<p class="text-gray-800 dark:text-gray-200 text-base font-medium">Abnormal Blood Pressure Reading</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Robert Johnson - Yesterday at 9:12 AM</p>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<a class="text-sm font-medium text-primary hover:underline" href="doctor-patient-view.html">View Patient</a> <button class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200">Archive</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

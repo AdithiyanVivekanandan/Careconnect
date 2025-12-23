@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareConnect Patient Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4A90E2",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+.material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+		} </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#333333] dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-10 bg-white dark:bg-background-dark border-b border-solid border-b-[#f0f2f5] dark:border-b-gray-700 px-6 sm:px-10 md:px-20 lg:px-40">
+<div class="flex items-center justify-between whitespace-nowrap h-20 max-w-screen-xl mx-auto">
+<div class="flex items-center gap-4 text-[#111418] dark:text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined !text-4xl">
+                                health_and_safety
+                            </span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em]"><a href="index.html">CareConnect</a></h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-primary text-sm font-bold leading-normal border-b-2 border-primary pb-1" href="patient_dashboard.html">Dashboard</a>
+<a class="text-[#333333] dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="patient_medication.html">Medication</a>
+<a class="text-[#333333] dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="patient_history.html">Health History</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSoPdP7Xu5StJbXtzE3L0VfhpoDg-Zv_kGNgI_10jjEGxxrevSmd1RbO_TFEHctO7kyW3Hx6BhQU1_Dqm24Sd3c1dGGlDpGxp-jDaawRdZ9k6JMZSlMAyd38VHRaSNF-xknEbBlQCDPta46kKoRdquRF4dENQdFbRc4ngaJZYIyt3-keJyVXqmKM7iwjRGVeKON3rs9o1cj69kEfDY1ZmQMgB7g4eEKBcaTqbkN9bUxeUUWAa6T1zxRAaqVtAuT5DOSBTUPsOD7Eg");'></div>
+</div>
+</div>
+</header>
+<main class="px-6 sm:px-10 md:px-20 lg:px-40 flex-1 py-10">
+<div class="layout-content-container flex flex-col max-w-screen-xl mx-auto gap-8">
+<div class="flex flex-wrap justify-between gap-3">
+<div class="flex min-w-72 flex-col gap-1">
+<p class="text-[#111418] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Good morning, Alex.</p>
+<p class="text-[#5f758c] dark:text-gray-400 text-base font-normal leading-normal">October 26, 2023</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#333333] dark:text-gray-200">Heart Rate</h3>
+<span class="material-symbols-outlined text-red-500">favorite</span>
+</div>
+<div>
+<span class="text-5xl font-bold text-[#111418] dark:text-white">72</span>
+<span class="text-lg text-[#5f758c] dark:text-gray-400 ml-1">BPM</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
+                                    Normal
+                                </span>
+<p class="text-xs text-[#5f758c] dark:text-gray-500">Last updated: 5 min ago</p>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#333333] dark:text-gray-200">Blood Pressure</h3>
+<span class="material-symbols-outlined text-blue-500">blood_pressure</span>
+</div>
+<div>
+<span class="text-5xl font-bold text-[#111418] dark:text-white">120/80</span>
+<span class="text-lg text-[#5f758c] dark:text-gray-400 ml-1">mmHg</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
+                                    Normal
+                                </span>
+<p class="text-xs text-[#5f758c] dark:text-gray-500">Last updated: 10 min ago</p>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#333333] dark:text-gray-200">SpO2</h3>
+<span class="material-symbols-outlined text-purple-500">spo2</span>
+</div>
+<div>
+<span class="text-5xl font-bold text-[#111418] dark:text-white">98</span>
+<span class="text-lg text-[#5f758c] dark:text-gray-400 ml-1">%</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300">
+                                    Monitoring
+                                </span>
+<p class="text-xs text-[#5f758c] dark:text-gray-500">Last updated: 2 min ago</p>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#333333] dark:text-gray-200">Temperature</h3>
+<span class="material-symbols-outlined text-orange-500">thermostat</span>
+</div>
+<div>
+<span class="text-5xl font-bold text-[#D0021B]">38.5</span>
+<span class="text-lg text-[#5f758c] dark:text-gray-400 ml-1">°C</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300">
+                                    Critical
+                                </span>
+<p class="text-xs text-[#5f758c] dark:text-gray-500">Last updated: 1 min ago</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-4">
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Next Dose</h3>
+<div class="mt-4">
+<p class="text-[#333333] dark:text-gray-300 text-lg font-medium">Aspirin, 81mg</p>
+<p class="text-[#5f758c] dark:text-gray-400 text-base font-normal">10:00 AM</p>
+</div>
+<div class="flex items-center gap-4 mt-6">
+<a href="patient_medication.html" class="flex-1 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Mark as Taken</span>
+</a>
+<a href="patient_medication.html" class="flex-1 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-background-light dark:bg-gray-700 border border-gray-300 dark:border-gray-600 text-[#333333] dark:text-gray-300 text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Snooze</span>
+</a>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Upcoming Appointment</h3>
+<div class="mt-4">
+<p class="text-[#333333] dark:text-gray-300 text-lg font-medium">Dr. Evelyn Reed, Oncologist</p>
+<p class="text-[#5f758c] dark:text-gray-400 text-base font-normal">October 30, 2023 at 2:00 PM</p>
+</div>
+<div class="mt-6 text-right">
+<a class="text-primary font-medium hover:underline" href="patient-appointments.html">View all appointments</a> </div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-sm mt-4 flex flex-col md:flex-row items-center justify-between">
+<div class="flex-1">
+<h3 class="text-[#111418] dark:text-white text-2xl font-bold">Explore Your Health Trends</h3>
+<p class="text-[#5f758c] dark:text-gray-400 mt-2">Review your progress and gain insights into your health journey over time.</p>
+</div>
+<div class="mt-6 md:mt-0 md:ml-6">
+<a href="patient_history.html" class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">View My Detailed History</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

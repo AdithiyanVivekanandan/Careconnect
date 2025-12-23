@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareConnect - Sign In</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<script>
+        // Tailwind Configuration for color variables and fonts
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2D4A6E",
+                        "secondary": "#28A745",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+		}
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex-grow grid grid-cols-1 lg:grid-cols-2">
+<div class="relative hidden lg:flex flex-col justify-center items-center p-12 bg-primary text-white">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCflZPpe5byyP3Dv5ZofnE0E5RQYck_QLcydQKsD7VH2k8Vmngb2T9xx-vYKqYXWG30GW3O9uiBpfoYg8pBftaq4frqXs43AoQQj66d0qJBtkQ-LddjjT74REEDvtumiHxaHtwFykNxKZswKwWHVQmC-8oQfbjo9rxbVWeNNhGYcjFlcwfi09lKMSAwsQTut_a_--Dt8vmumYJMyACynASaVTTzpCnUTBeXHTeR7ky4ejSvPNwkKF2q4k8991T6ZaI6Adj3Xd5MrhM');">
+<div class="absolute inset-0 bg-primary/80"></div>
+</div>
+<div class="relative z-10 flex flex-col gap-6 max-w-md">
+<h1 class="text-4xl font-black tracking-tight"><a href="index.html" class="text-white hover:opacity-80 transition-opacity">CareConnect</a></h1>
+<div class="flex flex-col gap-3">
+<p class="text-4xl font-black leading-tight tracking-[-0.033em]">Welcome Back to Your Circle of Care.</p>
+<p class="text-base font-normal leading-normal text-white/80">A secure and simple way to access your care plan and connect with your support network.</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-background-light dark:bg-background-dark">
+<div class="w-full max-w-md space-y-8">
+<div class="flex flex-col items-center text-center lg:hidden">
+<h1 class="text-3xl font-black tracking-tight text-primary dark:text-white"><a href="index.html" class="hover:opacity-80 transition-opacity">CareConnect</a></h1>
+<p class="mt-2 text-lg text-gray-600 dark:text-gray-300">Welcome Back to Your Circle of Care.</p>
+</div>
+<div class="bg-white dark:bg-background-dark/50 p-8 rounded-xl shadow-lg w-full space-y-6">
+<div>
+<h2 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">Sign In</h2>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Please enter your details to continue.</p>
+</div>
+<div class="flex flex-col space-y-3">
+<button class="flex w-full items-center justify-center gap-3 rounded-lg bg-gray-100 dark:bg-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 h-12 px-5 text-sm font-semibold text-gray-800 dark:text-white">
+<svg class="h-5 w-5" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.578 12.27c0-.72-.06-1.42-.18-2.1H12v3.98h5.92c-.26 1.28-1.03 2.37-2.19 3.12v2.58h3.32c1.94-1.78 3.05-4.42 3.05-7.58z" fill="#4285F4"></path><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.32-2.58c-.98.66-2.23 1.06-3.96 1.06-3.03 0-5.59-2.04-6.5-4.82H2.1v2.67C3.93 20.44 7.7 23 12 23z" fill="#34A853"></path><path d="M5.5 14.08c-.22-.66-.35-1.36-.35-2.08s.13-1.42.35-2.08V7.25H2.1C1.2 9.04.73 10.96.73 13s.47 3.96 2.1 5.75l3.4-2.67z" fill="#FBBC05"></path><path d="M12 5.18c1.62 0 3.06.56 4.21 1.64l2.94-2.94C17.46 2.18 14.97 1 12 1 7.7 1 3.93 3.56 2.1 6.82l3.4 2.67c.91-2.78 3.47-4.82 6.5-4.82z" fill="#EA4335"></path></svg>
+<span class="truncate">Sign in with Google</span>
+</button>
+<button class="flex w-full items-center justify-center gap-3 rounded-lg bg-gray-100 dark:bg-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 h-12 px-5 text-sm font-semibold text-gray-800 dark:text-white">
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.189 4.398c.343-.94.65-1.896.791-2.862C16.92.83 15.754 0 14.343 0c-1.802 0-3.08 1.026-3.922 1.026-.81 0-1.896-.994-3.275-.994-2.31 0-4.305 1.834-4.305 4.544 0 2.279 1.294 4.512 2.762 4.512.94 0 1.962-.84 3.05-1.026.173.94.482 1.864.79 2.762-.973.344-1.93.81-2.73 1.517-1.77 1.55-2.923 3.738-2.923 6.136 0 1.293.31 2.52 1.058 3.518.78.973 1.896 1.77 3.243 1.802 1.262.032 2.378-.714 3.243-.714.865 0 1.93.714 3.275.714 1.294 0 2.379-.746 3.109-1.688 1.12-1.484 1.484-3.518 1.484-5.378 0-3.14-2.245-5.22-4.13-6.843a4.42 4.42 0 0 0-1.12-.682zM13.66 3.276c.482-.682 1.326-1.155 2.115-1.155.242 0 .484.065.682.161-.649.973-1.392 2.06-2.029 3.013-.518-.682-1.294-1.155-2.08-1.155-.21 0-.419.032-.617.097.583-.94 1.392-1.995 1.93-2.96z"></path></svg>
+<span class="truncate">Sign in with Apple</span>
+</button>
+</div>
+<div class="relative flex items-center py-2">
+<div class="flex-grow border-t border-gray-300 dark:border-gray-600"></div>
+<span class="flex-shrink mx-4 text-sm text-gray-500 dark:text-gray-400">OR</span>
+<div class="flex-grow border-t border-gray-300 dark:border-gray-600"></div>
+</div>
+<form id="loginForm" class="space-y-6">
+<div class="relative">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="email">Email Address</label>
+<div class="mt-1 relative rounded-md shadow-sm">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="material-symbols-outlined text-gray-400">mail</span>
+</div>
+<input autocomplete="email" class="block w-full rounded-md border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700/50 py-3 pl-10 pr-3 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm" id="email" name="email" required="" type="email"/>
+</div>
+</div>
+<div class="relative">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="password">Password</label>
+<div class="mt-1 relative rounded-md shadow-sm">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="material-symbols-outlined text-gray-400">lock</span>
+</div>
+<input autocomplete="current-password" class="block w-full rounded-md border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700/50 py-3 pl-10 pr-10 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm" id="password" name="password" required="" type="password"/>
+<button class="absolute inset-y-0 right-0 flex items-center pr-3" onclick="this.previousElementSibling.type = this.previousElementSibling.type === 'password' ? 'text' : 'password'" type="button">
+<span class="material-symbols-outlined text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">visibility</span>
+</button>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="role">Sign In As</label>
+<select id="role" name="role" class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700/50 py-3 pl-3 pr-10 text-gray-900 dark:text-white focus:outline-none focus:ring-primary focus:border-primary sm:text-sm">
+<option value="patient">Patient</option>
+<option value="doctor">Doctor</option>
+</select>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center">
+<input class="h-4 w-4 rounded border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700 text-secondary focus:ring-secondary/50" id="remember-me" name="remember-me" type="checkbox"/>
+<label class="ml-2 block text-sm text-gray-900 dark:text-gray-300" for="remember-me">Remember me</label>
+</div>
+<div class="text-sm">
+<a class="font-medium text-primary hover:text-primary/80" href="forgot-password.html">Forgot your password?</a>
+</div>
+</div>
+<div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white bg-secondary hover:bg-secondary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary/50 transition-colors" type="submit">
+                                    Sign In
+                                </button>
+</div>
+</form>
+<p class="text-center text-sm text-gray-600 dark:text-gray-400">
+                            Don't have an account?
+                            <a class="font-medium text-primary hover:text-primary/80" href="signup.html">Sign Up</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+    document.getElementById('loginForm').addEventListener('submit', function(event) {
+        // 1. Prevent the browser's default form submission
+        event.preventDefault();
+
+        // 2. In a real app, validation and authentication would happen here.
+        // For the frontend demo, we skip auth and focus on routing.
+
+        // 3. Get the selected role value
+        const role = document.getElementById('role').value;
+
+        // 4. Perform the client-side redirection based on the role
+        if (role === 'doctor') {
+            window.location.href = 'doctor_dashboard.html';
+        } else {
+            // Default to 'patient' or if 'patient' is explicitly selected
+            window.location.href = 'patient_dashboard.html';
+        }
+    });
+</script>
+</body>
+</html>

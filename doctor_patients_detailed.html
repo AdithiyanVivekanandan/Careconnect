@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Patient File - CareConnect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#007BFF",
+            "background-light": "#F8F9FA",
+            "background-dark": "#111921",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#343A40] dark:text-gray-200">
+<div class="relative flex h-screen w-full flex-row">
+<aside class="flex flex-col w-64 bg-white dark:bg-gray-800 border-r border-[#DEE2E6] dark:border-gray-700">
+<div class="flex items-center justify-center h-16 border-b border-[#DEE2E6] dark:border-gray-700">
+<h1 class="text-2xl font-bold text-primary"><a href="doctor_dashboard.html">CareConnect</a></h1>
+</div>
+<div class="flex flex-col flex-grow p-4 gap-2">
+<a class="flex items-center gap-3 px-3 py-2 text-[#343A40] dark:text-gray-200 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30" href="doctor_dashboard.html">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white bg-primary rounded-lg" href="doctor-patients.html"> <span class="material-symbols-outlined">groups</span>
+<p class="text-sm font-medium">Patients</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#343A40] dark:text-gray-200 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30" href="doctor-calendar.html"> <span class="material-symbols-outlined">calendar_month</span>
+<p class="text-sm font-medium">Calendar</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#343A40] dark:text-gray-200 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30" href="doctor-messages.html"> <span class="material-symbols-outlined">mail</span>
+<p class="text-sm font-medium">Messages</p>
+</a>
+</div>
+<div class="p-4 border-t border-[#DEE2E6] dark:border-gray-700">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Doctor's profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvPSQfLFDjtdD6qBUdfqY2j-cnBO-x4WkraqDseQznALKYNWpmGjJeCVBObAxcdn4rvLtFx7tlSOfJiKMczFo_Y1DyzPFPF6JTyr2XtBmcYUaYlVq7GeLAc35SQgRBNwgC3tTpnVL9KDTP0aGc85ztcmjTQDwQRuibF0Swi5FT22zdyzJctDN9Q0qyt7-RjbW5THPANBwy9w6RD5UvbkQO38CEliY0cpMhF82uWWR-oo08Ew9tE6SlcrkfqWgKO2w1ownbQ1oaZrU');"></div>
+<div>
+<h2 class="text-[#343A40] dark:text-white text-base font-semibold">Dr. Evelyn Reed</h2>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Oncologist</p>
+</div>
+</div>
+</div>
+</aside>
+<main class="flex-1 flex flex-col h-screen overflow-y-auto">
+<header class="sticky top-0 z-10 p-4 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border-b border-[#DEE2E6] dark:border-gray-700">
+<div class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-24 w-24" data-alt="Patient's profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbepFNRgTLdo21ElSiGYV9NbOLhw_yscWDapvQufL6kOAbZdFPeRRTE863rZc1TipFKfgYeMMwmQgM_70cJNyhCA4beyTMVrEVCxY6R_TxSoahTBW47hrxPze43CvEJL1JgVRnGowbvZdpaJ3co0PbtIW6KqnYDi7RuSw3ugxzgbruCAmlUp8F5ZNxGqcmHfxjxssIfvS288z7gBTutwgAPSCFxoUaOOec7r1AJosRuFD5MXHtQ4cM5WGcnk1917VbqD-VvS2Lr_0');"></div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-3">
+<p class="text-[#343A40] dark:text-white text-[22px] font-bold">Johnathan 'John' Doe</p>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-[#DC3545]/10 text-[#DC3545] dark:bg-[#DC3545]/20">
+                  Critical Alert Active
+                </span>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-base">Male, 68 years old</p>
+<p class="text-gray-500 dark:text-gray-400 text-base">Patient ID: JD12345</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/30 text-primary dark:text-white text-sm font-bold">
+<span>Prescribe Medication</span> </button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold">
+<span>Schedule Appointment</span> </button>
+</div>
+</div>
+</header>
+<div class="border-b border-[#DEE2E6] dark:border-gray-700 px-4 bg-white dark:bg-gray-800">
+<div class="flex gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary pb-[13px] pt-4" href="doctor-patient-view.html">
+<p class="text-sm font-bold">Overview</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-white pb-[13px] pt-4" href="doctor-patient-vitals.html"> <p class="text-sm font-bold">Vitals History</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-white pb-[13px] pt-4" href="doctor-patient-medication.html"> <p class="text-sm font-bold">Medication Adherence</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-white pb-[13px] pt-4" href="doctor-patient-alerts.html"> <p class="text-sm font-bold">Alert Log</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-white pb-[13px] pt-4" href="doctor-patient-notes.html"> <p class="text-sm font-bold">Clinical Notes</p>
+</a>
+</div>
+</div>
+<div class="p-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 flex flex-col gap-6">
+<div>
+<h2 class="text-[#343A40] dark:text-white text-xl font-bold mb-4">Live Vitals</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="flex flex-col gap-2 rounded-lg p-4 bg-white dark:bg-gray-800 border border-[#DEE2E6] dark:border-gray-700">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Heart Rate</p>
+<p class="text-[#343A40] dark:text-white text-2xl font-bold">72 bpm</p>
+<p class="text-[#28A745] text-sm font-medium">+1.2%</p>
+</div>
+<div class="flex flex-col gap-2 rounded-lg p-4 bg-white dark:bg-gray-800 border border-[#DC3545] dark:border-[#DC3545]">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Blood Pressure</p>
+<p class="text-[#DC3545] text-2xl font-bold">145/92 mmHg</p>
+<p class="text-[#DC3545] text-sm font-medium">High</p>
+</div>
+<div class="flex flex-col gap-2 rounded-lg p-4 bg-white dark:bg-gray-800 border border-[#DEE2E6] dark:border-gray-700">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">SpO2</p>
+<p class="text-[#343A40] dark:text-white text-2xl font-bold">98%</p>
+<p class="text-[#28A745] text-sm font-medium">Stable</p>
+</div>
+<div class="flex flex-col gap-2 rounded-lg p-4 bg-white dark:bg-gray-800 border border-[#FFC107] dark:border-[#FFC107]">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Temperature</p>
+<p class="text-[#FFC107] text-2xl font-bold">38.5°C</p>
+<p class="text-[#FFC107] text-sm font-medium">Fever</p>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-[#343A40] dark:text-white text-xl font-bold mb-4">Current Prescriptions</h2>
+<div class="bg-white dark:bg-gray-800 rounded-lg border border-[#DEE2E6] dark:border-gray-700 overflow-hidden">
+<ul class="divide-y divide-[#DEE2E6] dark:divide-gray-700">
+<li class="p-4 flex justify-between items-center">
+<div>
+<p class="font-semibold text-[#343A40] dark:text-white">Cisplatin</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">50mg, IV, once every 3 weeks</p>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Started: 2023-05-15</p>
+</li>
+<li class="p-4 flex justify-between items-center">
+<div>
+<p class="font-semibold text-[#343A40] dark:text-white">Ondansetron</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">8mg, Oral, twice daily</p>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Started: 2023-05-15</p>
+</li>
+<li class="p-4 flex justify-between items-center">
+<div>
+<p class="font-semibold text-[#343A40] dark:text-white">Dexamethasone</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">4mg, Oral, daily</p>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Started: 2023-05-15</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1 flex flex-col gap-6">
+<div>
+<h2 class="text-[#343A40] dark:text-white text-xl font-bold mb-4">Active Alerts</h2>
+<div class="bg-white dark:bg-gray-800 rounded-lg border border-[#DEE2E6] dark:border-gray-700 p-4 flex flex-col gap-3">
+<div class="flex items-start gap-3 p-3 rounded-lg bg-[#DC3545]/10 dark:bg-[#DC3545]/20">
+<span class="material-symbols-outlined text-[#DC3545] mt-1">warning</span>
+<div>
+<p class="font-bold text-[#DC3545]">Critical Hypotension Alert</p>
+<p class="text-sm text-gray-700 dark:text-gray-300">BP at 85/50 mmHg. Immediate attention required.</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">2 mins ago</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-3 rounded-lg bg-[#FFC107]/10 dark:bg-[#FFC107]/20">
+<span class="material-symbols-outlined text-[#FFC107] mt-1">priority_high</span>
+<div>
+<p class="font-bold text-[#FFC107]">Medication Non-Adherence</p>
+<p class="text-sm text-gray-700 dark:text-gray-300">Missed dose of Cisplatin.</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">1 day ago</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-[#343A40] dark:text-white text-xl font-bold mb-4">Latest Clinical Note</h2>
+<div class="bg-white dark:bg-gray-800 rounded-lg border border-[#DEE2E6] dark:border-gray-700 p-4">
+<div class="flex justify-between items-center mb-2">
+<p class="font-semibold text-gray-700 dark:text-gray-300">Dr. Emily Carter</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">2023-10-26</p>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-4">Patient reported increased fatigue and mild nausea following the last chemotherapy session. Vitals are generally stable, but blood pressure is trending higher. Discussed potential adjustment to anti-nausea medication. Patient remains in good spirits despite side effects. Scheduled follow-up for next week to monitor symptoms and vitals closely.</p>
+<a class="text-sm font-bold text-primary mt-3 inline-block" href="doctor-patient-notes.html">Read More</a> </div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

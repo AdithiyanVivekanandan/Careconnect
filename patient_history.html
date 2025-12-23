@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareConnect - Health History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2D4A6E",
+            "background-light": "#F7F9FC",
+            "background-dark": "#111921",
+            "normal-light": "#E8F5E9",
+            "elevated-light": "#FFF8E1",
+            "high-light": "#FFEBEE",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+.material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+		}
+ </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full">
+<aside class="sticky top-0 h-screen w-64 bg-white dark:bg-gray-800 shadow-md">
+<div class="flex flex-col h-full p-4">
+<div class="flex items-center gap-3 mb-8">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="John Doe profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCA5pYaWJvWij6v0p0Ul5nzo3tfTfwYE7mBcqIOCaaxPPGVXmkwRk2anu8wyeNMaEsLTogdU4mfKdz9OeNijOGkOLE5nXs2K9aCsL5EL252y0JrzimKZ0O7eGj32Sd_tIs7GseZRnGyx_zTnE0BvYidB9KG_xLtjLIOCAnQ2ixO_0dusIcAzBHuzxtq05kHQded7aMFJ1_s6SahQbiNNbr6gBRr7dGkCmRtRkL4LSscvesfG67zijl0u58UpUuap5gOYa7YsSvFPsI");'></div>
+<div class="flex flex-col">
+<h1 class="text-gray-800 dark:text-white text-lg font-semibold">John Doe</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Patient</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="patient_dashboard.html"> <span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="patient-appointments.html"> <span class="material-symbols-outlined">calendar_month</span>
+<span class="text-sm font-medium">Appointments</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="patient-messages.html"> <span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-sm font-medium">Messages</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg bg-primary/10 text-primary dark:bg-primary/20" href="patient-history.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="text-sm font-medium">Health History</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="patient-resources.html"> <span class="material-symbols-outlined">book</span>
+<span class="text-sm font-medium">Resources</span>
+</a>
+</nav>
+<div class="mt-auto">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="patient-settings.html"> <span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">Settings</span>
+</a>
+</div>
+</div>
+</aside>
+<main class="flex-1 p-8">
+<div class="max-w-4xl mx-auto">
+<header class="flex flex-wrap items-center justify-between gap-4 mb-8">
+<div class="flex-1 min-w-0">
+<h1 class="text-3xl font-black text-gray-800 dark:text-white tracking-tight">My Health History</h1>
+<p class="text-gray-500 dark:text-gray-400 mt-1">View and track your vital signs over time.</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex h-10 items-center justify-center rounded-lg bg-white dark:bg-gray-800 shadow-sm border border-gray-200 dark:border-gray-700 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-3 has-[:checked]:bg-primary/10 has-[:checked]:text-primary text-gray-600 dark:text-gray-300 dark:has-[:checked]:bg-primary/20 text-sm font-medium">
+<span>Last 7 Days</span>
+<input checked="" class="invisible w-0" name="date-range" type="radio" value="7days"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-3 has-[:checked]:bg-primary/10 has-[:checked]:text-primary text-gray-600 dark:text-gray-300 dark:has-[:checked]:bg-primary/20 text-sm font-medium">
+<span>Last 30 Days</span>
+<input class="invisible w-0" name="date-range" type="radio" value="30days"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-3 has-[:checked]:bg-primary/10 has-[:checked]:text-primary text-gray-600 dark:text-gray-300 dark:has-[:checked]:bg-primary/20 text-sm font-medium">
+<span>Last 90 Days</span>
+<input class="invisible w-0" name="date-range" type="radio" value="90days"/>
+</label>
+</div>
+<button class="flex items-center justify-center h-10 w-10 rounded-lg bg-white dark:bg-gray-800 shadow-sm border border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-xl">calendar_today</span>
+</button>
+</div>
+</header>
+<div class="space-y-6">
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-6">
+<h2 class="text-lg font-semibold text-gray-800 dark:text-white mb-4">Heart Rate</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Avg</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">78 <span class="text-base font-normal">bpm</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">High</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">95 <span class="text-base font-normal">bpm</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Low</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">62 <span class="text-base font-normal">bpm</span></p>
+</div>
+</div>
+<div class="relative h-64">
+<div class="absolute inset-0 grid grid-rows-3">
+<div class="bg-high-light dark:bg-red-900/20"></div>
+<div class="bg-elevated-light dark:bg-amber-900/20"></div>
+<div class="bg-normal-light dark:bg-green-900/20"></div>
+</div>
+<svg class="absolute inset-0" fill="none" height="100%" preserveaspectratio="none" viewbox="0 0 500 256" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 170 C 71.4 170, 71.4 120, 142.8 120 C 214.2 120, 214.2 150, 285.7 150 C 357.1 150, 357.1 100, 428.5 100 C 500 100, 500 130, 500 130" stroke="#2D4A6E" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-6">
+<h2 class="text-lg font-semibold text-gray-800 dark:text-white mb-4">Blood Pressure</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Avg</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">118/75 <span class="text-base font-normal">mmHg</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">High</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">130/85 <span class="text-base font-normal">mmHg</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Low</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">110/70 <span class="text-base font-normal">mmHg</span></p>
+</div>
+</div>
+<div class="relative h-64">
+<div class="absolute inset-0 grid grid-rows-3">
+<div class="bg-high-light dark:bg-red-900/20"></div>
+<div class="bg-elevated-light dark:bg-amber-900/20"></div>
+<div class="bg-normal-light dark:bg-green-900/20"></div>
+</div>
+<svg class="absolute inset-0" fill="none" height="100%" preserveaspectratio="none" viewbox="0 0 500 256" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 120 C 71.4 120, 71.4 80, 142.8 80 C 214.2 80, 214.2 110, 285.7 110 C 357.1 110, 357.1 70, 428.5 70 C 500 70, 500 90, 500 90" stroke="#2D4A6E" stroke-linecap="round" stroke-width="3"></path>
+<path d="M0 180 C 71.4 180, 71.4 160, 142.8 160 C 214.2 160, 214.2 190, 285.7 190 C 357.1 190, 357.1 150, 428.5 150 C 500 150, 500 170, 500 170" stroke="#2D4A6E" stroke-dasharray="5 5" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-6">
+<h2 class="text-lg font-semibold text-gray-800 dark:text-white mb-4">SpO2 (Oxygen Saturation)</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Avg</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">98<span class="text-base font-normal">%</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">High</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">99<span class="text-base font-normal">%</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Low</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">96<span class="text-base font-normal">%</span></p>
+</div>
+</div>
+<div class="relative h-64">
+<div class="absolute inset-0 grid grid-rows-3">
+<div class="bg-normal-light dark:bg-green-900/20"></div>
+<div class="bg-elevated-light dark:bg-amber-900/20"></div>
+<div class="bg-high-light dark:bg-red-900/20"></div>
+</div>
+<svg class="absolute inset-0" fill="none" height="100%" preserveaspectratio="none" viewbox="0 0 500 256" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 80 C 71.4 80, 71.4 60, 142.8 60 C 214.2 60, 214.2 90, 285.7 90 C 357.1 90, 357.1 50, 428.5 50 C 500 50, 500 70, 500 70" stroke="#2D4A6E" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-6">
+<h2 class="text-lg font-semibold text-gray-800 dark:text-white mb-4">Temperature</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Avg</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">98.6<span class="text-base font-normal">°F</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">High</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">99.1<span class="text-base font-normal">°F</span></p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg p-4 bg-gray-50 dark:bg-gray-700/50">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Low</p>
+<p class="text-2xl font-bold text-gray-800 dark:text-white">98.2<span class="text-base font-normal">°F</span></p>
+</div>
+</div>
+<div class="relative h-64">
+<div class="absolute inset-0 grid grid-rows-3">
+<div class="bg-high-light dark:bg-red-900/20"></div>
+<div class="bg-elevated-light dark:bg-amber-900/20"></div>
+<div class="bg-normal-light dark:bg-green-900/20"></div>
+</div>
+<svg class="absolute inset-0" fill="none" height="100%" preserveaspectratio="none" viewbox="0 0 500 256" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 180 C 71.4 180, 71.4 160, 142.8 160 C 214.2 160, 214.2 190, 285.7 190 C 357.1 190, 357.1 150, 428.5 150 C 500 150, 500 170, 500 170" stroke="#2D4A6E" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center">
+<button class="bg-primary text-white font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-opacity-50 transition-colors">
+<span class="material-symbols-outlined align-middle -mt-1 mr-2" style="font-size: 20px;">download</span>
+            Download Full Report (PDF)
+          </button>
+</div>
+</div>
+</main>
+</div>
+</body></html>
